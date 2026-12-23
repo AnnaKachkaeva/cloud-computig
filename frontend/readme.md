@@ -13,6 +13,7 @@ docker tag tap-frontend:local 826012020208.dkr.ecr.eu-north-1.amazonaws.com/tap-
 push to repository:
 docker push 826012020208.dkr.ecr.eu-north-1.amazonaws.com/tap-frontend:latest
 
-after pushong new image go to Amazom Elastic Container Service and update container.
-![alt text](image.png)
-it will take 1-2 minutes. previus version wil be deleted automatically.
+aws ecs update-service --cluster tap-project-cluster --service tap-frontend --force-new-deployment --region eu-north-1
+
+prewiev will be opened, can be closed by by tapping "q".
+update will take 1-2 minutes. previus version wil be deleted automatically.
