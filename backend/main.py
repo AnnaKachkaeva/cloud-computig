@@ -1,4 +1,5 @@
 import json
+import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
@@ -14,3 +15,8 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     HTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
+
+def burn_cpu():
+    end_time = time.time() + 60
+    while time.time() < end_time:
+    #  do some stupid shit here
